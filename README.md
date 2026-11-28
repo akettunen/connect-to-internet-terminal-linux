@@ -1,2 +1,4 @@
-# connect-to-internet-terminal-linux
-just so i remember easily
+```
+nmcli device wifi list
+nmcli device wifi connect "SSID" password "yourpassword"
+```
